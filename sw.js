@@ -1,5 +1,5 @@
 /* Mis cuentas: guarda la app para que abra sin internet. Los datos viven en el celular (localStorage), nunca acá. */
-const V='mis-cuentas-19972afd';
+const V='mis-cuentas-32bd0483';
 const CORE=['./','./index.html','./manifest.webmanifest','./icon-192.png','./icon-512.png','./icon-maskable-512.png','./apple-touch-icon.png','./shortcut-nuevo.png'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(V).then(c=>c.addAll(CORE)).then(()=>self.skipWaiting()))});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k.startsWith('mis-cuentas-')&&k!==V).map(k=>caches.delete(k)))).then(()=>self.clients.claim()))});
