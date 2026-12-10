@@ -1,0 +1,51 @@
+{
+ "name": "Mis cuentas",
+ "short_name": "Mis cuentas",
+ "description": "Control de gastos mes a mes: fijos, cuotas, topes y metas de ahorro.",
+ "lang": "es-AR",
+ "id": "./",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "orientation": "portrait",
+ "background_color": "#d5dbe0",
+ "theme_color": "#d5dbe0",
+ "categories": [
+  "finance",
+  "productivity"
+ ],
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon-maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ],
+ "shortcuts": [
+  {
+   "name": "Cargar un gasto",
+   "short_name": "Cargar",
+   "url": "./?nuevo=1",
+   "icons": [
+    {
+     "src": "shortcut-nuevo.png",
+     "sizes": "96x96",
+     "type": "image/png"
+    }
+   ]
+  }
+ ]
+}
